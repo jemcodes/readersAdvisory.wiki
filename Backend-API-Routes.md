@@ -11,8 +11,6 @@
 ### Reader CRUD
 * Submit quiz answers to create a new account: POST/api/readers
 
-* Get a list of readers: GET/api/readers
-
 * Get a single reader: GET/api/readers/:id
 
 * Get a single reader's preferences: GET/api/readers/:id/preferences
