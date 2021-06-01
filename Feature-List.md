@@ -16,6 +16,8 @@
 
 ## Future Features
 
+* Full Reader Dashboard
+    - Expand simple preferences view to include subscription management
 * Full Advisor Dashboard
     - Expand simple ticket view into a dashboard with varieties of tasks and phases for Advisor's work progress with particular Readers
 * Stripe Integration
