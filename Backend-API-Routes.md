@@ -36,8 +36,6 @@
 
 * Get a lit of products from which to curate orders: `GET/api/products`
 
-* Get a list of orders for a single user: `GET/api/readers/:readerId/orders`
-
 * Submit a form to create an order: `POST/api/orders/`
 
 * Submit a form to update an existing order: `PUT/api/orders/:id`
