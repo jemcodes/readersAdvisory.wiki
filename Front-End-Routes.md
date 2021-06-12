@@ -2,25 +2,40 @@
 
 ### A logged-out Reader should be able to:
 
-* See a landing page where they can log in or start the sign-up quiz: `GET/`
+* See a landing page with a navigation menu: `GET/`
 
-* See the sign-up quiz: `GET/reader-quiz`
+* See a sign-up form: `GET/sign-up`
+
+* See a login form: `GET/login`
+
 
 ### A logged-in Reader should be able to:
 
-* See their existing preferences: `GET/preferences`
+* See a form to create preferences: `GET/reader-quiz`
 
-* See a form to update their existing preferences: `GET/preferences/update`
+* See their existing preferences: `GET/readers/:reader_id/preferences`
 
-* See a form to delete their existing preferences: `GET/preferences/update`
+* See a form to update their existing preferences: `GET/readers/:reader_id/preferences/update`
 
-* See a form to delete their existing account: `GET/preferences/update`
+* See a button to delete their existing preferences: `GET/readers/:reader_id/preferences/update`
+
+* See a button to delete their existing account: `GET/readers/:reader_id/preferences`
 
 ## Advisors
 
 ### A logged-out Advisor should be able to
 
-* See a landing page where they can log in: `GET/`
+* See a landing page with a navigation menu: `GET/`
+
+* See a login form: `GET/advisor-login`
+
+### A logged-in Advisor should be able to:
+
+* See a list of all readers assigned to them: `GET/my-readers`
+
+----
+
+## Future Routes
 
 ### A logged-in Advisor should be able to:
 
@@ -38,7 +53,8 @@
 
 ## Messages
 
-### A logged-out user should be able to:
+### A logged-in Reader or Advisor should be able to:
+
 * See a list of all their messages: `GET/messages`
 
 * See a form to create a new message: `GET/messages/new`
