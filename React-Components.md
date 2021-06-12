@@ -1,38 +1,48 @@
 ## Readers
 
 ### Reader Auth
-* ReaderLogin
-* ReaderSignup
-* ReaderDemo
+* LoginForm
+* SignUpForm
+* DemoUser
+* LogoutButton
 
 ### Reader Preferences CRUD
-* Questionnaire
-* ViewPreferences
-* EditPreferences
-* DeletePreferences
-* DeleteAccount
+* CreatePreferences
+* ShowPreferences
+* UpdatePreferences
 
 ### Reader Subscription CRUD
-* ViewSubscription
-* EditSubscription
-* DeleteSubscription
+* CreateSubscription
+* ShowSubscription
+* UpdateSubscription
 
 ---
 
 ## Advisors
 
 ### Advisor Auth
-* AdvisorLogin
-* AdvisorDemo
+* AdvisorLoginForm
+* DemoAdvisor
 
 ### Advisor Account Management CRUD
-* AdvisorTickets
-* ViewOrders
-* EditOrders
-* DeleteOrders
-* ViewProductList
+* ShowOrders
 
 ---
+
+## Site-wide
+* Home
+* Footer
+* NavBar
+* ProtectedRoute
+
+---
+
+## Future Components
+* AddToOrder
+* CreateOrder
+* UpdateOrder
+* DeleteOrder
+* ShowProducts
 
 ## Messages
 
@@ -42,7 +52,7 @@
 * ReaderEditMessages
 * ReaderDeleteMessages
 
-### Advisore Message CRUD
+### Advisor Message CRUD
 * AdvisorViewMessages
 * AdvisorCreateMessages
 * AdvisorEditMessages
