@@ -1,4 +1,4 @@
-## [📚 View the fabulously colorful version here 📚](https://drawsql.app/jemcodes/diagrams/the-readers-advisory)
+![DB Schema Image](https://github.com/jemcodes/readersAdvisory/blob/main/react-app/src/images/db-schema.png)
 
 ## Main Features
 
@@ -92,5 +92,3 @@
 ---
 
 *in a real-world app, would never store payment info this way for security reasons
-
-![DB Schema Image](https://github.com/jemcodes/readersAdvisory/blob/main/react-app/src/images/db-schema.png)
