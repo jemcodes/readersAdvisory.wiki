@@ -2,7 +2,7 @@
 
 Demonstrates that menus offer new readers, returning readers, and existing advisors a different experience based on their roles
 
-![SigninModal](https://github.com/jemcodes/ginAndTonnies/blob/main/frontend/public/images/signinModal.png)
+![NavBarDemo](https://github.com/jemcodes/readersAdvisory/blob/main/react-app/src/images/navbar-demo.gif)
 
 ---
 
@@ -10,7 +10,7 @@ Demonstrates that menus offer new readers, returning readers, and existing advis
 
 Demonstrates that a Reader can view their existing preferences
 
-![DrinksList](https://github.com/jemcodes/ginAndTonnies/blob/main/frontend/public/images/drinksList.png)
+![ViewReaderPreferences](https://github.com/jemcodes/readersAdvisory/blob/main/react-app/src/images/view-reader-pref.png)
 
 ---
 
@@ -18,4 +18,4 @@ Demonstrates that a Reader can view their existing preferences
 
 Demonstrates that a Reader can update their existing preferences
 
-![SingleDrinkDetails](https://github.com/jemcodes/ginAndTonnies/blob/main/frontend/public/images/singleDrinkDetail.png)
+![UpdateReaderPreferences](https://github.com/jemcodes/readersAdvisory/blob/main/react-app/src/images/update-reader-pref.png)
