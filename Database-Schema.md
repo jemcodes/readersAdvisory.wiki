@@ -92,3 +92,5 @@
 ---
 
 *in a real-world app, would never store payment info this way for security reasons
+
+![DB Schema Image](https://github.com/jemcodes/readersAdvisory/blob/main/react-app/src/images/db-schema.png)
